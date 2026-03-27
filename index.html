@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Sandhya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Sandhya</h2>
+        <ul>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Bonjour, je suis Sandhya 👋</h1>
+    <p>Développeuse Web | Créative | Passionnée</p>
+    <button onclick="scrollToProjects()">Voir mes projets</button>
+</section>
+
+<section id="about">
+    <h2>À propos</h2>
+    <p>Je suis une développeuse web passionnée par la création de sites modernes et interactifs.</p>
+</section>
+
+<section id="projects">
+    <h2>Mes Projets</h2>
+    <div class="project">
+        <h3>To-Do App</h3>
+        <p>Application de gestion de tâches en JavaScript.</p>
+    </div>
+    <div class="project">
+        <h3>Site E-commerce</h3>
+        <p>Boutique en ligne avec panier.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Sandhya</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
